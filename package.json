@@ -1,0 +1,41 @@
+{
+  "name": "wssweep",
+  "version": "0.1.0",
+  "description": "Zero-config whitespace doctor: find (and --fix) trailing whitespace, mixed line endings, missing/extra final newlines, BOMs and mixed indentation. Zero dependencies.",
+  "bin": {
+    "wssweep": "bin/cli.js"
+  },
+  "main": "src/core.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "whitespace",
+    "trailing-whitespace",
+    "line-endings",
+    "crlf",
+    "eol",
+    "lint",
+    "formatter",
+    "cli",
+    "ci"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjdoor/wssweep.git"
+  },
+  "homepage": "https://github.com/jjdoor/wssweep#readme",
+  "bugs": {
+    "url": "https://github.com/jjdoor/wssweep/issues"
+  }
+}
